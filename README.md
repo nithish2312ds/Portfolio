@@ -25,7 +25,7 @@ Node 22 LTS recommended (`.nvmrc`).
 
 ## Edit your content
 
-Everything recruiter-facing lives in `src/data/`:
+Everything lives in `src/data/`:
 
 | File | What |
 |---|---|
