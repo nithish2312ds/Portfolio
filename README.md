@@ -1,16 +1,8 @@
-# The Highway — Nithish Kumar's cinematic 3D portfolio
+# The Highway — My cinematic 3D portfolio
 
-A geared-up rider travels an endless night highway in red and black. Six
-checkpoints along the road reveal the portfolio: About, Experience, Education,
-Projects, Skills and Contact. Scroll to ride, or let autoplay carry you;
-recruiters can jump to any section from the persistent menu. When the rider
-reaches the end of the road the site hands over to the plain text version, so
-every visitor finishes on a page they can read, search and print.
+A geared-up version of me rides an endless night highway in red and black. Six checkpoints along the road show my portfolio: About, Experience, Education, Projects, Skills and Contact. Scroll to ride with me, or let autoplay carry you. If you are a recruiter, you can jump to any section from the menu that stays on screen. When I reach the end of the road, the site hands over to the plain text version, so every visitor ends on a page they can read, search and print.
 
-Built with Next.js 16 (static export), React Three Fiber, drei, GSAP,
-Zustand and Tailwind 4. The motorcycle, rider and world are procedural
-low-poly geometry (Road Rash-inspired), so the site ships **no 3D model
-downloads** and deploys anywhere as static files.
+I built it with Next.js 16 (static export), React Three Fiber, drei, GSAP, Zustand and Tailwind 4. I made the motorcycle, the rider and the world as procedural low-poly geometry (Road Rash-inspired), so the site ships no 3D model downloads and deploys anywhere as static files.
 
 ## Run locally
 
